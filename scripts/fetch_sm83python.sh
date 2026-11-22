@@ -5,7 +5,8 @@
 #   that needs credentials). PYTHON picks the interpreter for the venv (PyPy runs the
 #   long rungs several times faster).
 set -euo pipefail
-COMMIT=95f2b8b39c1a1b3890d3b47b39cb1f698e948eca
+# 1f312fa = 95f2b8b after sm83-python's history rewrite of 2026-11-21 (same tree).
+COMMIT=1f312fa3c9e60c2fc43d7044ddf2a95219d0d36b
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 DEST=${1:-"$ROOT/external/sm83-python"}
 SOURCE=${2:-https://github.com/alewman/sm83-python}
