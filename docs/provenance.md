@@ -22,3 +22,16 @@ Counts: clean 4 (own additions), cite 1 (inherited), rewrite 0, unclear 0.
 
 History: 5 commits, no deleted files, no removed citations. `docs/handoff-brief.md` holds
 machine paths (not a provenance matter). SPDX headers: 0 of 34 source files (owed).
+
+## Author respect (2026-11-26)
+
+Kept apart from the licence verdicts above. SonoSooS's *Gameboy CPU internals* credits
+emu-russia/dmgcpu, which builds on msinger's dmg-schematics (derived from furrtek's
+DMG-CPU-Inside), so it is in furrtek's lineage: **set aside by Aubrey, 2026-11-26** (the question
+sm83-python's provenance.md left open that day is answered). This repository never pinned or
+fetched the gist; four comments it inherited (`src/control.rs` HALT, `src/core.rs` dispatch,
+`src/rotate.rs` CB prefix, `src/stop.rs`) now cite the evidence sm83-python cites instead
+(Gekkio's VHDL, GBCTR, Pan Docs, SameBoy as a comparator). No behaviour changed. The facts and
+their status are sm83-python's `docs/provenance.md` "Author respect", S1-S13 (sm83-python
+`40c387f`). The reference pin stays `1f312fa`: the sm83-python change was comments and docs
+only, so no repin is needed for this.

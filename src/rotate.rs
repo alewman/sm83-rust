@@ -2,8 +2,9 @@
 //! (`_rotate.py`).
 //!
 //! `$CB` is an instruction whose second cycle fetches the CB opcode without an interrupt
-//! check, so CB instructions are uninterruptible two-byte opcodes (SonoSooS "$CB prefix";
-//! U10). Every CB operation takes the value in and returns the new value, setting its flags.
+//! check, so CB instructions are uninterruptible two-byte opcodes (DOC: GBCTR's CB
+//! pseudocode fetches `IR` with no `intr`; SameBoy agrees; U10). Every CB operation takes
+//! the value in and returns the new value, setting its flags.
 //!
 //! Rust: values are widened to `u32` where the reference's integers would exceed a byte, and
 //! the result masked, as `_rotate_a` and `_shifted` mask it.
