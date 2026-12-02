@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """Write the lockstep scenarios (rungs 1 and 4).
 
 Run it with the reference's interpreter: the die programs come from the reference's own
@@ -15,9 +16,9 @@ SoC with its interrupt cases.
 Rung 4, interrupts, HALT and STOP: every scenario of the reference's
 ``tests/test_special_states.py``; ``test_bus_schedule.py``'s idea widened to every opcode and
 CB opcode from random states (IE, IF, IME, a pending EI, the HALT bug and in-cycle requests
-included); the die-run HALT programs (``scripts/die_halt.py``'s 15 scenarios, and the
-timer-woken ones of ``scripts/dmgsim_halt.py`` with the wake swept over 17 moments) on the
-mock SoC; and an interrupt workout under seeded random requests between steps and inside
+included); the die-run HALT programs (``scripts/die_halt.py``'s 15 scenarios, and the 24
+timer-woken cases of ``scripts/die_programs.py`` ``add_timer_halt_cases`` with the wake swept
+over 17 moments) on the mock SoC; and an interrupt workout under seeded random requests between steps and inside
 bus cycles, ``halt_sees`` and ``late`` included, with STOP answered every way.
 """
 

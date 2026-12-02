@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """A gate that cannot fail proves nothing: build the crate with one fault at a time and
 check that some rung catches each.
 

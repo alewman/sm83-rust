@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Arithmetic and logic: the eight A-register ALU operations, INC/DEC, 16-bit adds, DAA
 //! (`_alu.py`).
 //!

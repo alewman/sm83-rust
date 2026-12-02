@@ -1,5 +1,7 @@
-//! A Rust Sharp SM83 (Game Boy CPU) core transcribed from sm83-python at `95f2b8b` and
-//! proven equivalent to it at every M-cycle: every bus access in order (address, value,
+// SPDX-License-Identifier: MIT
+//! A Rust Sharp SM83 (Game Boy CPU) core transcribed from sm83-python (at `95f2b8b`; the
+//! reference pin is now `40c387f`, whose `src/` differs in comments only) and proven
+//! equivalent to it at every M-cycle: every bus access in order (address, value,
 //! direction, the IDU), boundary kinds, and all of `CpuState`.
 //!
 //! Each module is the transcription of one `sm83_python/*.py` module, with the same handler

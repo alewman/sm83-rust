@@ -1,12 +1,15 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
 # The reference, sm83-python at the pinned commit, into external/ with a venv.
 # Usage: scripts/fetch_sm83python.sh [DEST] [SOURCE]
 #   SOURCE: a git URL or a local clone (default: GitHub; while sm83-python is private,
 #   that needs credentials). PYTHON picks the interpreter for the venv (PyPy runs the
 #   long rungs several times faster).
 set -euo pipefail
-# 1f312fa = 95f2b8b after sm83-python's history rewrite of 2026-11-21 (same tree).
-COMMIT=1f312fa3c9e60c2fc43d7044ddf2a95219d0d36b
+# 40c387f: sm83-python main, 2026-11-26. Its src/ differs from the previous pin 1f312fa
+# (= 95f2b8b, the transcribed revision, after the history rewrite of 2026-11-21) in comments
+# only: the author-respect re-citations (docs/provenance.md "Author respect").
+COMMIT=40c387f6f0fb7c734e2981782db9e8217d41c745
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 DEST=${1:-"$ROOT/external/sm83-python"}
 SOURCE=${2:-https://github.com/alewman/sm83-python}

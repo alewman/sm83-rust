@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! The reference's `tests/test_special_states.py`, transcribed: dispatch, HALT, EI/DI,
 //! STOP, the holes, $FFFF. These run in CI; rung 4 compares the same scenarios with the
 //! reference itself, by hand.

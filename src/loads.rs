@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Load, store, stack and high-page instructions: LD, LDH, PUSH, POP (`_loads.py`).
 //!
 //! Each handler runs after the opcode fetch and performs the M-cycles GBCTR lists between the

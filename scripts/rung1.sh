@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
 # Rung 1: trace lockstep with the reference on programs: blargg cpu_instrs 01-11 and the
 # Mooneye CPU ROMs in the test-ROM harness (first STEPS boundaries each, default 200,000),
 # and the die all-opcodes ROM on the mock SoC; every M-cycle compared.

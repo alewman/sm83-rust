@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Immutable values for capturing and restoring SM83 processor state (`state.py`).
 //!
 //! Rust: the field types enforce the reference's ranges (`u8`, `u16`,

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """Write src/opcodes.rs from the reference's generated ``sm83_python._opcodes``.
 
 The reference generates its table from GBCTR's opcodes.toml and gb-opcodes' lengths

@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Registers, the bus, and the shape of `step()`: fetch, interrupt dispatch, HALT (`_core.py`).
 //!
 //! The bus contract (sm83-python docs/handoff-brief.md "The bus contract"): every M-cycle is
@@ -350,8 +351,10 @@ impl Sm83 {
                 return 1;
             }
             // The interrupt flag rose in an earlier cycle: the CPU resumes in this one, with no
-            // idle cycle first (dmg-sim wakes in the cycle after IF rises). It dispatches if IME
-            // is on, else fetches the byte after the HALT again.
+            // idle cycle first (TEST ROM: on gameboy-python, one extra idle cycle here fails
+            // Mooneye halt_ime1_timing2-GS and di_timing-GS, verified on DMG; OBSERVED
+            // 2026-11-26, docs/provenance.md "Author respect"). It dispatches if IME is on, else
+            // fetches the byte after the HALT again.
             self.halted = false;
         }
         if effective_ime && pending {

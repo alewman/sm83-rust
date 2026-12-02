@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Public SM83 CPU API (`cpu.py`).
 //!
 //! The host owns memory and every device. It implements [`crate::Bus`] (`read`, `write`,

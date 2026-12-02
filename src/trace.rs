@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Deterministic processor-boundary traces in the reference's version 1 JSON Lines schema
 //! (`trace.py`, with the parts of `debug.py` and `disasm.py` a writer needs;
 //! sm83-python docs/trace-schema.md).

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """The reference's half of rung 5: sm83-python's own ``replay_file``, printed as the same
 JSON as ``target/release/replay``. Run it with the reference's interpreter.
 

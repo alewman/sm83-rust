@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Rung 3: blargg `cpu_instrs` 01, 03-11 and the Mooneye CPU ROMs in the test-ROM harness,
 //! natively (the reference's `tests/test_blargg.py` and `tests/test_mooneye.py`).
 //!

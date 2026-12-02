@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
 # Rung 4: interrupts, HALT and STOP in lockstep with the reference: the scenarios of
 # test_special_states.py, every opcode from random states (test_bus_schedule.py widened),
 # the interrupt workout under seeded random requests (halt_sees and late included), and the

@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Run a scenario and write its boundary trace (rungs 1 and 4).
 //!
 //!     trace SCENARIO.json [--out TRACE.jsonl]

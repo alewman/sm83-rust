@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Rung 2: SingleStepTests `sm83`, 498 files x 1,000 cases (the reference's
 //! `tests/sst_runner.py`, transcribed).
 //!

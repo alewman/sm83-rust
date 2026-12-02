@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! What the board tells the core about a `STOP` (`stop.py`; docs/timing.md "STOP").
 //!
 //! The core cannot decide STOP alone: the outcome depends on the joypad lines, KEY1 and the

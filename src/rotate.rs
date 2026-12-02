@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Rotates, shifts, SWAP and single-bit operations: the A-register rotates and the CB page
 //! (`_rotate.py`).
 //!

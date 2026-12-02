@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Opcode decoding: bit patterns, first match wins, mapped to handlers (`_dispatch.py`).
 //!
 //! A pattern is eight characters, `0` and `1` for fixed bits and `x` for a field the handler

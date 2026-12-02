@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Rung 5: replay a MAME trace on the core (the reference's `replay_file`) and print the
 //! result as JSON, for `scripts/rung5.sh` to compare with the reference's on the same trace.
 //!

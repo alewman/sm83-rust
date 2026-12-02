@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
 # Rung 5: MAME replay. Each trace directory (cart.gb + error.log, from sm83-python's
 # scripts/mame_trace.py --io) is replayed by the reference's replay_file and by this crate's
 # transcription; the two results (lines compared, interrupts raised, HALT groups skipped,

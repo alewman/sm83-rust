@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Replay a MAME 0.285 trace of real Game Boy code on the core (`replay.py`; validation.md
 //! rung 4).
 //!

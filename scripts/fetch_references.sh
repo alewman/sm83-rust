@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
 # The third-party test material, at the reference's pins, into external/references/
 # (nothing here is committed): SingleStepTests sm83 (rung 2), blargg's test ROMs and the
 # Mooneye Test Suite build (rungs 1 and 3). Files are checked against

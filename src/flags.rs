@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! The SM83 flag register: Z N H C in bits 7-4, bits 3-0 always zero (`_flags.py`).
 //!
 //! Rust: the reference's `Flags` `IntFlag` is the four constants; nothing
