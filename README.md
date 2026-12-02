@@ -1,8 +1,9 @@
 # sm83-rust
 
 A Rust Sharp SM83 (Game Boy CPU) core transcribed from
-[sm83-python](https://github.com/alewman/sm83-python) at `95f2b8b` and proven equivalent to
-it at every M-cycle: every bus access in order (address, value, direction, the IDU, the
+[sm83-python](https://github.com/alewman/sm83-python) (transcribed at `95f2b8b`; the reference
+pin is `40c387f`, whose `src/` differs from it in comments only) and proven equivalent to it at
+every M-cycle: every bus access in order (address, value, direction, the IDU, the
 idle/locked/halted cycles that drive `$0000` or `{PCH,$00}`), boundary kinds, and all of
 `CpuState` (`halt_dispatch`, `stop_if` and the in-step `pending_at_fetch` and `unsampled`
 included). It is the CPU of [gameboy-rust](https://github.com/alewman/gameboy-rust). The crate
@@ -28,8 +29,11 @@ cargo test --release      # the transcribed special-state tests and the example 
 
 ## Status
 
-All five rungs pass and 12 of 12 seeded faults are caught; no divergence from sm83-python
-was found. Results and exact commands: [docs/status.md](docs/status.md).
+All five rungs pass against sm83-python `40c387f` (re-run 2026-12-02) and 12 of 12 seeded
+faults are caught; no divergence from sm83-python was found. This is fidelity to the reference;
+what the hardware evidence behind it is, and where it is HYPOTHESIS, is the reference's
+(sm83-python `docs/provenance.md`, and [docs/provenance.md](docs/provenance.md) "Author
+respect" here). Results and exact commands: [docs/status.md](docs/status.md).
 
 | Rung | What | Result |
 | --- | --- | --- |

@@ -1,10 +1,34 @@
-# Status (2026-11-12)
+# Status (2026-12-02)
 
-Every module of sm83-python `95f2b8b` is transcribed, all five rungs pass and every seeded
-fault is caught. The ladder was run at `105b8c1` on Linux x86_64, rustc 1.93.1, the reference
-on PyPy 7.3.20 (Python 3.11).
+Every module of sm83-python is transcribed (at `95f2b8b`), all five rungs pass against the
+reference pin `40c387f` (sm83-python main, 2026-11-26) and every seeded fault is caught.
 
-## What passed
+## Re-run at the new pin (2026-12-02)
+
+The reference moved from `1f312fa` (= `95f2b8b` after sm83-python's history rewrite) to
+`40c387f`. Its `src/` changed in comments only (the author-respect re-citations; `git diff
+1f312fa 40c387f -- src` is 11 lines in four files, all comments), so the crate's code did not
+move; the comment in `src/core.rs` at the wake was re-cited the same way (docs/provenance.md
+"Author respect") and SPDX headers were added to the 34 source files. The whole ladder was run
+on that tree (bd4573c plus those changes, committed after as the 2026-12-02 commits), Linux
+x86_64, rustc 1.93.1, the reference on PyPy 7.3.20, three cores:
+
+| Gate | Result |
+| --- | --- |
+| `cargo test --release` | 17 + 1 pass |
+| rung 1 | 23 of 23 traces identical |
+| rung 2 | 498 files, 498,000 cases, 0 failed |
+| rung 3 | 22 of 22 |
+| rung 4 | 57 of 57 identical; the committed `conformance/scenarios/` regenerate byte-identical from the new pin |
+| rung 5 | 16 of 16 replays identical, the same counts as below (halt_bug: both stop at line 195,426, C07E vs MAME C07D) |
+| faults | 12 caught, 0 missed (`cargo test` alone catches 8: `daa-carry-threshold`, `jr-drives-pc`, `stop-if-zero` and `add-sp-h-off-by-one` need the rungs; the 2026-11-12 text below says 9, though `tests/` changed only in comments since: that count is not reproduced and no log of it survives) |
+
+Logs (local, not committed): `external/logs-2026-12-02/` (`summary.txt` and one log per gate).
+Rung 4's 17 timer-woken HALT scenarios are fidelity only: the reference once ran the program on a die
+simulation now set aside for its author's wishes, and its hardware timing is HYPOTHESIS until a real-console run (docs/provenance.md
+"Author respect", row 7).
+
+## What passed (2026-11-12, at `105b8c1`, reference `95f2b8b`)
 
 | Rung | Result | Command |
 | --- | --- | --- |
